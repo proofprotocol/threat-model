@@ -241,6 +241,6 @@ This run predates any other published standard defining adversarial execution pr
 
 ---
 
-*CC BY 4.0 — Attribution to Craig Thomas Ellrod required.*  
+*CC BY 4.0 — Attribution to Craig Ellrod required.*  
 *Proof Economy™ Standards Alliance (PESA) — proofprotocol.io*  
 *"Proof is the new Currency"*
