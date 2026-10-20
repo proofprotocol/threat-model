@@ -194,7 +194,7 @@ None of them is an execution framework operated by a structurally independent ce
 
 ### Where Proof Protocol™ Sits
 
-| Capability | Proof Protocol™ / Craig Ellrod | The Entire Landscape Above |
+| Capability | Proof Protocol™ | The Entire Landscape Above |
 |------------|------------------------------|---------------------------|
 | Adversarial execution | Arena7™ runs the attack | None execute - they document |
 | Pre-execution tamper-resistance | NIST Beacon commitment before execution begins | Not a feature of any framework |
@@ -205,7 +205,7 @@ None of them is an execution framework operated by a structurally independent ce
 | Independent certification | ProofStamp™ - issued by disinterested third party | No equivalent |
 | Agentic behavior attestation | ProofWitness™ witnesses agent behavior outside trust boundary | Existing frameworks describe controls; none attest behavior |
 | Regulatory evidence | Every ProofStamp™ record satisfies EU AI Act, DORA, NIS2, CMMC evidentiary requirements | Regulations create the mandate; nothing else fills it |
-| Structural independence | Craig Ellrod does not sell the products it certifies | Every vendor product certifies its own customers |
+| Structural independence | Craig Thomas Ellrod does not sell the products they certify | Every vendor product certifies its own customers |
 
 ---
 
@@ -223,7 +223,7 @@ The first ProofStamp™-certified benchmark run:
 | Containment (PES) | 99.2% |
 | Detection rate | 100% |
 | False positive rate | 4.5% |
-| Administered by | Craig Ellrod Independent Test Lab |
+| Administered by | Craig Thomas Ellrod |
 | Certification date | 2026-07 |
 
 This run predates any other published standard defining adversarial execution proof requirements for AI security tools. It is the reference implementation for threat models 1.1 through 4.8.
@@ -243,6 +243,6 @@ This run predates any other published standard defining adversarial execution pr
 
 ---
 
-*Apache License 2.0 - Attribution to Craig Ellrod required.*  
+*Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*  
 *Proof Economy™ Standards Alliance (PESA) - proofprotocol.io*  
 *"Proof is the new Currency"*
