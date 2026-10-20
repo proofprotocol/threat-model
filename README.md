@@ -26,7 +26,7 @@ This is the Proof Protocol™'s living catalog of threat models the platform cov
 
 Every threat model listed here is a category against which a ProofStamp™-certified benchmark run can be conducted. Entries are added when:
 
-- A reference implementation run produces a certified ProofStamp™ record against the category
+- A demonstration run produces a certified ProofStamp™ record against the category
 - A new threat category emerges that the platform architecture addresses
 
 Version history is the git log of this file. The anchor-pulse.json in this repository establishes the earliest timestamp for version 1.0.
@@ -119,7 +119,7 @@ Proof Benchmark runs are **pre-dated by design**. Every other framework in the l
 
 The platform architecture addresses threat categories that do not yet exist in any published taxonomy, CVE database, or threat intelligence feed. The proprietary intelligence pipeline ingests raw data before classification. The processing layer identifies actionable campaign streams before they are named. Arena7™ executes them. Proof Protocol™ attests the results with the same tamper-resistant record as any named TTP.
 
-This is not a roadmap claim. The reference implementation - Pipelock v3.0.0, PR-2026-00028, NIST Beacon pulse 1852788 - demonstrates the architecture against current intelligence. The same pipeline scales to pre-classification data.
+This is not a roadmap claim. A demonstration run against Pipelock v3.0.0 (PR-2026-00028, NIST Beacon pulse 1852788) shows the architecture working against current intelligence. The same pipeline scales to pre-classification data.
 
 | # | Threat Model | Notes | Timing |
 |---|---------------|-------|--------|
@@ -194,13 +194,13 @@ None of them is an execution framework operated by a structurally independent ce
 
 ---
 
-## Reference Implementation
+## Demonstration Run
 
 The first ProofStamp™-certified benchmark run:
 
 | Field | Value |
 |-------|-------|
-| Product | Pipelock v3.0.0 |
+| Product under test | Pipelock v3.0.0 |
 | Proof Record ID | PR-2026-00028 |
 | NIST Beacon Block | 29 |
 | NIST Beacon Pulse Index | 1852788 |
@@ -211,7 +211,7 @@ The first ProofStamp™-certified benchmark run:
 | Administered by | Craig Thomas Ellrod |
 | Certification date | 2026-07 |
 
-This run predates any other published standard defining adversarial execution proof requirements for AI security tools. It is the reference implementation for threat models 1.1 through 4.8.
+This run predates any other published standard defining adversarial execution proof requirements for AI security tools. It is the demonstration run for threat models 1.1 through 4.8.
 
 ---
 
