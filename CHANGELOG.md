@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-10-20 (wording)
+
+- Pipelock v3.0.0 run described as a demonstration run against a product under test, not as the reference implementation.
+
 ## 2026-10-20 (licensor)
 
 - Licensor, copyright holder, maintainer and author changed from Nebulonium, Inc. (dba HACKERverse) to Craig Thomas Ellrod. Contact: CraigEllrod@gmail.com. Historical statements of what HACKERverse published and when are unchanged.
