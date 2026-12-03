@@ -6,7 +6,7 @@
 **Version:** 1.0
 **Status:** Living Document
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
-**Maintained by:** Proof Economy™ Standards Alliance (PESA)
+**Maintained by:** Craig Thomas Ellrod
 **Repository:** https://github.com/proofprotocol
 **Published:** 2026-07-14
 **Last Updated:** 2026-07-14
@@ -16,7 +16,7 @@
 ## Cite as
 
 Ellrod, C. (2026). Proof Protocol Living Threat Model.
-Proof Economy Standards Alliance (PESA). https://doi.org/10.5281/zenodo.21379780
+Zenodo. https://doi.org/10.5281/zenodo.21379780
 
 ---
 
@@ -226,5 +226,5 @@ This run predates any other published standard defining adversarial execution pr
 ---
 
 *Apache License 2.0 - Attribution to Craig Thomas Ellrod required.*
-*Proof Economy™ Standards Alliance (PESA) - proofprotocol.io*
+*Craig Thomas Ellrod - proofprotocol.io*
 *"Proof is the new Currency"*
